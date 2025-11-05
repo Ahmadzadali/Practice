@@ -1,0 +1,14 @@
+C:\Users\Murad\source\repos\Exceptio_Practice\Exceptio_Practice\bin\Debug\net8.0\Exceptio_Practice.exe
+C:\Users\Murad\source\repos\Exceptio_Practice\Exceptio_Practice\bin\Debug\net8.0\Exceptio_Practice.deps.json
+C:\Users\Murad\source\repos\Exceptio_Practice\Exceptio_Practice\bin\Debug\net8.0\Exceptio_Practice.runtimeconfig.json
+C:\Users\Murad\source\repos\Exceptio_Practice\Exceptio_Practice\bin\Debug\net8.0\Exceptio_Practice.dll
+C:\Users\Murad\source\repos\Exceptio_Practice\Exceptio_Practice\bin\Debug\net8.0\Exceptio_Practice.pdb
+C:\Users\Murad\source\repos\Exceptio_Practice\Exceptio_Practice\obj\Debug\net8.0\Exceptio_Practice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Murad\source\repos\Exceptio_Practice\Exceptio_Practice\obj\Debug\net8.0\Exceptio_Practice.AssemblyInfoInputs.cache
+C:\Users\Murad\source\repos\Exceptio_Practice\Exceptio_Practice\obj\Debug\net8.0\Exceptio_Practice.AssemblyInfo.cs
+C:\Users\Murad\source\repos\Exceptio_Practice\Exceptio_Practice\obj\Debug\net8.0\Exceptio_Practice.csproj.CoreCompileInputs.cache
+C:\Users\Murad\source\repos\Exceptio_Practice\Exceptio_Practice\obj\Debug\net8.0\Exceptio_Practice.dll
+C:\Users\Murad\source\repos\Exceptio_Practice\Exceptio_Practice\obj\Debug\net8.0\refint\Exceptio_Practice.dll
+C:\Users\Murad\source\repos\Exceptio_Practice\Exceptio_Practice\obj\Debug\net8.0\Exceptio_Practice.pdb
+C:\Users\Murad\source\repos\Exceptio_Practice\Exceptio_Practice\obj\Debug\net8.0\Exceptio_Practice.genruntimeconfig.cache
+C:\Users\Murad\source\repos\Exceptio_Practice\Exceptio_Practice\obj\Debug\net8.0\ref\Exceptio_Practice.dll
